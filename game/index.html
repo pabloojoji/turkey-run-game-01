@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Wattle's Great Thanksgiving Escape: a turkey runs from the farmyard to the kitchen, dodging the oven and the carving knife, to reach the Freedom Gate before Farmer Silas catches it.">
+<title>Wattle's Great Thanksgiving Escape</title>
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #2e1c0e;
+  }
+  #game {
+    position: fixed;
+    display: block;
+    touch-action: none;
+    background: #7fb6e8;
+  }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Wattle's Great Thanksgiving Escape: a turkey runs from the farmyard to the kitchen, jumping fences and ducking knives to reach the Freedom Gate before Farmer Silas catches it"></canvas>
+<noscript><p style="color:#fff3d6;font:20px Georgia,serif;text-align:center;margin-top:40vh">Wattle's Great Thanksgiving Escape needs JavaScript to run.</p></noscript>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
